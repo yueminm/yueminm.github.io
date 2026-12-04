@@ -729,17 +729,17 @@ footer.sticky-bottom {
 
       .author {
         a {
-          border-bottom: 1px dashed var(--global-theme-color);
+          color: var(--global-text-color);
 
           &:hover {
-            border-bottom-style: solid;
-            text-decoration: none;
+            color: var(--global-text-color);
+            text-decoration: underline;
           }
         }
 
         > em {
-          border-bottom: 1px solid;
           font-style: normal;
+          font-weight: bold;
         }
 
         > span.more-authors {
